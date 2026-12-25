@@ -39,6 +39,10 @@ def cay_ikram_et():
         if random.random() < 0.1:
             print("(Sistem iç sesi: İkramda ısrar etmek mi, yoksa... devam et.)")
 
+# Gizli siyasi not (sadece meraklılar için, base64 olarak saklı):
+# w4dheSBpa3RpZGFyxLEgaGVyIMWfZXlpIMOnw7Z6ZXIgYW1hIMOnYXnEsW4ga2VuZGlzaSBkZSBiaXIgaWt0aWRhcmTEsXIuIEdpemxpIG5vdDogQsO8cm9rcmFzaXlpIGRlIMOnYXlsYSB5ZW5lYmlsaXJpei4gQ2lkZGkgZGXEn2lsLg==
+# (Decode edersen bir şeyler görürsün. Ciddi değil, çay şakası.)
+
 if __name__ == "__main__":
     try:
         cay_ikram_et()
